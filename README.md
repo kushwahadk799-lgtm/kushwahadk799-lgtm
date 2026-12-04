@@ -74,4 +74,10 @@ I enjoy building practical projects, learning new technologies, and automating d
 
 **Learn → Build → Automate → Deploy → Improve**
 
+
+## 🐍 Contribution Snake
+
+![Snake animation](https://raw.githubusercontent.com/kushwahadk799-lgtm/kushwahadk799-lgtm/output/github-contribution-grid-snake.svg)
+
+
 ⭐ Thanks for visiting my GitHub profile!
